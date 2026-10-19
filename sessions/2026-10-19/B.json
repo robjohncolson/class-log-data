@@ -1,0 +1,21 @@
+{
+  "date": "2026-10-19",
+  "section": "B",
+  "course": "apstats",
+  "plannedStart": "08:46",
+  "plannedEnd": "08:55",
+  "actualStart": "2026-10-19T08:46:50.128463-04:00[America\/New_York]",
+  "endBoundary": "2026-10-19T08:55-04:00[America\/New_York]",
+  "actualEnd": "2026-10-19T08:46:56.025434-04:00[America\/New_York]",
+  "model": "whisper-large-v3-turbo",
+  "state": "DONE",
+  "parts": [
+    {
+      "sequence": 1,
+      "file": "084650-part01.m4a",
+      "offsetSeconds": 0,
+      "complete": true
+    }
+  ],
+  "pauses": []
+}
