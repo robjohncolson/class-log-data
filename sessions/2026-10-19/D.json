@@ -1,0 +1,23 @@
+{
+  "date": "2026-10-19",
+  "section": "D",
+  "course": "algebra2",
+  "plannedStart": "20:47:12.871858",
+  "plannedEnd": "22:17:12.868368",
+  "actualStart": "2026-10-19T20:47:12.871858-04:00[America\/New_York]",
+  "endBoundary": "2026-10-19T22:17:12.868368-04:00[America\/New_York]",
+  "actualEnd": "2026-10-19T20:47:15.776335-04:00[America\/New_York]",
+  "model": "whisper-large-v3-turbo",
+  "state": "DONE",
+  "parts": [
+    {
+      "sequence": 1,
+      "file": "204712-part01.m4a",
+      "offsetSeconds": 0,
+      "complete": true,
+      "end": "2026-10-19T20:47:15.772159-04:00[America\/New_York]"
+    }
+  ],
+  "pauses": [],
+  "uploadAt": "2026-10-19T20:47:15.811429-04:00[America\/New_York]"
+}
