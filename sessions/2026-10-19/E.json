@@ -1,0 +1,23 @@
+{
+  "date": "2026-10-19",
+  "section": "E",
+  "course": "apstats",
+  "plannedStart": "20:47:17.618128",
+  "plannedEnd": "22:17:17.608220",
+  "actualStart": "2026-10-19T20:47:17.618128-04:00[America\/New_York]",
+  "endBoundary": "2026-10-19T22:17:17.608220-04:00[America\/New_York]",
+  "actualEnd": "2026-10-19T20:47:19.207966-04:00[America\/New_York]",
+  "model": "whisper-large-v3-turbo",
+  "state": "DONE",
+  "parts": [
+    {
+      "sequence": 1,
+      "file": "204717-part01.m4a",
+      "offsetSeconds": 0,
+      "complete": true,
+      "end": "2026-10-19T20:47:19.199821-04:00[America\/New_York]"
+    }
+  ],
+  "pauses": [],
+  "uploadAt": "2026-10-19T20:47:19.247727-04:00[America\/New_York]"
+}
