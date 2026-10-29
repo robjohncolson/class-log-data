@@ -1,0 +1,114 @@
+{
+  "date": "2026-10-29",
+  "section": "B",
+  "course": "apstats",
+  "plannedStart": "09:55",
+  "plannedEnd": "11:00",
+  "actualStart": "2026-10-29T09:55:15.266061-04:00[America\/New_York]",
+  "endBoundary": "2026-10-29T11:00-04:00[America\/New_York]",
+  "actualEnd": "2026-10-29T11:00:01.016616-04:00[America\/New_York]",
+  "model": "whisper-large-v3-turbo",
+  "state": "DONE",
+  "parts": [
+    {
+      "sequence": 1,
+      "file": "095515-part01.m4a",
+      "offsetSeconds": 0,
+      "complete": true,
+      "end": "2026-10-29T10:00:10.945196-04:00[America\/New_York]"
+    },
+    {
+      "sequence": 2,
+      "file": "095941-part02.m4a",
+      "offsetSeconds": 295,
+      "complete": true,
+      "end": "2026-10-29T10:05:06.064638-04:00[America\/New_York]"
+    },
+    {
+      "sequence": 3,
+      "file": "100436-part03.m4a",
+      "offsetSeconds": 590,
+      "complete": true,
+      "end": "2026-10-29T10:10:01.105030-04:00[America\/New_York]"
+    },
+    {
+      "sequence": 4,
+      "file": "100931-part04.m4a",
+      "offsetSeconds": 885,
+      "complete": true,
+      "end": "2026-10-29T10:14:56.066146-04:00[America\/New_York]"
+    },
+    {
+      "sequence": 5,
+      "file": "101426-part05.m4a",
+      "offsetSeconds": 1180,
+      "complete": true,
+      "end": "2026-10-29T10:19:51.194250-04:00[America\/New_York]"
+    },
+    {
+      "sequence": 6,
+      "file": "101921-part06.m4a",
+      "offsetSeconds": 1475,
+      "complete": true,
+      "end": "2026-10-29T10:24:46.163947-04:00[America\/New_York]"
+    },
+    {
+      "sequence": 7,
+      "file": "102416-part07.m4a",
+      "offsetSeconds": 1770,
+      "complete": true,
+      "end": "2026-10-29T10:29:41.183334-04:00[America\/New_York]"
+    },
+    {
+      "sequence": 8,
+      "file": "102911-part08.m4a",
+      "offsetSeconds": 2065,
+      "complete": true,
+      "end": "2026-10-29T10:34:36.165133-04:00[America\/New_York]"
+    },
+    {
+      "sequence": 9,
+      "file": "103406-part09.m4a",
+      "offsetSeconds": 2360,
+      "complete": true,
+      "end": "2026-10-29T10:39:31.152096-04:00[America\/New_York]"
+    },
+    {
+      "sequence": 10,
+      "file": "103901-part10.m4a",
+      "offsetSeconds": 2655,
+      "complete": true,
+      "end": "2026-10-29T10:44:26.138238-04:00[America\/New_York]"
+    },
+    {
+      "sequence": 11,
+      "file": "104356-part11.m4a",
+      "offsetSeconds": 2950,
+      "complete": true,
+      "end": "2026-10-29T10:49:21.060478-04:00[America\/New_York]"
+    },
+    {
+      "sequence": 12,
+      "file": "104851-part12.m4a",
+      "offsetSeconds": 3245,
+      "complete": true,
+      "end": "2026-10-29T10:54:15.966578-04:00[America\/New_York]"
+    },
+    {
+      "sequence": 13,
+      "file": "105346-part13.m4a",
+      "offsetSeconds": 3540,
+      "complete": true,
+      "end": "2026-10-29T10:59:10.804379-04:00[America\/New_York]"
+    },
+    {
+      "sequence": 14,
+      "file": "105841-part14.m4a",
+      "offsetSeconds": 3835,
+      "complete": true,
+      "end": "2026-10-29T11:00:01.011083-04:00[America\/New_York]"
+    }
+  ],
+  "pauses": [],
+  "uploadAt": "2026-10-29T11:00:01.079462-04:00[America\/New_York]"
+}
