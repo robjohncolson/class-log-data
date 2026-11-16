@@ -1,0 +1,27 @@
+---
+date: 2026-11-16
+course: algebra2
+section: C
+planned: 09:55-10:55
+recorded: 10:28:24-10:55:00
+pauses: 0
+parts: 6
+model: whisper-large-v3-turbo
+device: s24
+observerCard: skipped
+quality: good
+usable: 77%
+status: complete
+---
+
+[00:00] All right. If you have something like that written down that great You done with three reads You done with this How much time have we got? 30 minutes? 25 minutes? Alright guys, go ahead and open up IXL, go to class link and we're going to do a group jam. It's going to be for participation points and if you do good then I won't assign homework. Next time we're in class we'll be doing a quiz.
+
+[04:55] Raise your hand if you want me to explain this. Good. Jason, Tristan, Samuel, please join. Go to class link and click ISO. Explain. Yeah, yeah, yeah. I'm happy to. Find g of x where g of x is a translation for units down of f of x equals x squared. We always focusing on the vertex what happening to the vertex because in a vertex form that location is what matters x minus h squared plus k Our parent function f of x is x squared Or you can think about it as a times x minus h squared plus k In our parent function, A, because you can't see it, is 1. H, because it's not being affected, is 0. And K, because it's not moving up or anything, is 0. Now, we want to change those numbers to translate it four units down. So we have our function that looks like this. This is the vertex. Its coordinate is h, k. Or, in the case of this, it's 0, 0. K is our y value h is our x value If we moving stuff down we thinking y values right Negative Y values in this case K is negative 4 H they didn say anything about moving left or right Zero right We leave it alone A, they didn't say anything about stretching, compressing, or flipping. So it stays as 1. So, we replace the variables with what we got here, right? It's gonna be 1 times x minus 0 squared minus 4. We're not done yet, we have to simplify. x minus 0, you don't need to say that, it's just x, right? 1 times x squared minus 4. You don't really need those parentheses either because there's nothing next to the x, so it becomes 1 times x squared minus 4. And you also don't need to say 1 times x squared, just x squared minus 4. Over time you just skip straight down to this right After this gets so boring and you know it by heart Feels good. Excellent. 100%. Who was not in here? Samuel, please join.
+
+[09:50] The first one is the first one Aplausos Okay, Micaiah, Tristan, and Samuel, we're waiting for you. Looks like we can move to the next skill Samuel, do you have an answer? The first is the first one. The first is the first So let go Alright, we're moving on. Let's go to the next skill. Okay, raise your hand if you'd like me to explain this one. Alright. A parabola is opening up or down as a vertex of zero to zero to zero.
+
+[14:45] 0 passes through negative 8, negative 8. Right? It's equation in vertex form. The vertex form, and I have to memorize this, looks like this. Now, they're telling you where the vertex already is. The vertex is h, k, meaning if they tell you 0, 0, they just gave you h and k already. But, we don't know A. We need to know A. So they gave us a point. Negative 8, A. From this point we get two variables, x and y. So instead of A, we get x and y. Alright so if I replace x and y with these two variables not these two variables these two numbers the only variable that will be left is a which means we can solve a So let's do that. y is going to be 8, right? Was it 8? Negative 8. Oh boy. A, we still don't know, x is negative 8. Something like that. At this point, we just want to solve everything and keep your variable on one side of the equal sign, keep your numbers on the other. Negative 8 squared is 64. These two are stuck together as being multiplied. In order to break multiplication, you have to do the opposite, which is divide. So you divide both sides by 64. And you get A is negative 8 over 64 They have one last instruction over here that says simplified fractions So if you ask yourself can I divide 8 by 2 What do I get 4 right Can I divide 64 by 2 What do I get Yes So is it really 4 over 32? Okay, we're not done yet. Can I divide 4 by 2? Yes. Can I divide 32 by 2? Yeah, what do I get? 16, okay. Can I divide 2 by 2? Yes. Yes, what do I get? Yeah. Can I divide 16 by 2? Can I divide 1 by 2? No. Alright, if I can do that, then we stop, we simplify. Negative 1 over 8 is our A. So we have A H and K This guy disappears His only purpose was to find A So let rewrite it It going to be y equals negative 1 eighth x minus 0 squared plus 0 Okay, we don't need the zeros. Okay. It's clear? Oh, and make sure you say y equals, uh, IXL is finicky about that. You have to say y equals. y equals negative 1 eighth x squared. Okay, that was just a typo. You were in the neighborhood.
+
+[19:40] Maka, are you putting it in or should we go to the next one? Maka, just go to the next one. Okay. Alright. I'm betting this is the last question because you have to go, but also because you're going to get it perfect. I will see you next time. The first one is the first one. If you've already done this problem, the two of you, go ahead and get your phones. It's five minutes till the bell.
+
+[24:35] I'm just waiting on Nicole and Micaiah. Go ahead and put an answer in. You have to wrap up class, get your phones, put your folders away, that's what I'm saying. Hello, Bill. Please switch your phones.
