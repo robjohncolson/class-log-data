@@ -1,0 +1,58 @@
+{
+  "date": "2026-11-16",
+  "section": "C",
+  "course": "algebra2",
+  "plannedStart": "09:55",
+  "plannedEnd": "10:55",
+  "actualStart": "2026-11-16T10:28:24.236851-05:00[America\/New_York]",
+  "endBoundary": "2026-11-16T10:55-05:00[America\/New_York]",
+  "actualEnd": "2026-11-16T10:55:00.796734-05:00[America\/New_York]",
+  "model": "whisper-large-v3-turbo",
+  "state": "DONE",
+  "parts": [
+    {
+      "sequence": 1,
+      "file": "102824-part01.m4a",
+      "offsetSeconds": 0,
+      "complete": true,
+      "end": "2026-11-16T10:33:19.873910-05:00[America\/New_York]"
+    },
+    {
+      "sequence": 2,
+      "file": "103250-part02.m4a",
+      "offsetSeconds": 295,
+      "complete": true,
+      "end": "2026-11-16T10:38:14.992334-05:00[America\/New_York]"
+    },
+    {
+      "sequence": 3,
+      "file": "103745-part03.m4a",
+      "offsetSeconds": 590,
+      "complete": true,
+      "end": "2026-11-16T10:43:10.021672-05:00[America\/New_York]"
+    },
+    {
+      "sequence": 4,
+      "file": "104240-part04.m4a",
+      "offsetSeconds": 885,
+      "complete": true,
+      "end": "2026-11-16T10:48:05.061846-05:00[America\/New_York]"
+    },
+    {
+      "sequence": 5,
+      "file": "104735-part05.m4a",
+      "offsetSeconds": 1180,
+      "complete": true,
+      "end": "2026-11-16T10:53:00.097978-05:00[America\/New_York]"
+    },
+    {
+      "sequence": 6,
+      "file": "105230-part06.m4a",
+      "offsetSeconds": 1475,
+      "complete": true,
+      "end": "2026-11-16T10:55:00.785649-05:00[America\/New_York]"
+    }
+  ],
+  "pauses": [],
+  "uploadAt": "2026-11-16T10:55:00.875574-05:00[America\/New_York]"
+}
