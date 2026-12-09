@@ -1,0 +1,69 @@
+---
+date: 2026-12-09
+course: apstats
+section: E
+planned: 11:16-13:25
+recorded: 11:16:15-13:25:01
+pauses: 0
+parts: 27
+model: whisper-large-v3-turbo
+device: s24
+observerCard: none
+quality: good
+usable: 82%
+status: complete
+---
+
+[00:00] I don't mind. I'm gonna try to get up in the middle. Oh, okay. Yeah, bro, can you go to a corner? I don't mind. I'm gonna take a moment in the door, not running the day. Oh my gosh! You know what? Don't touch me. It was you, why was you? You closed the door, huh? I was literally staying right over like two minutes Why didn anybody let them in Huh Why didn anyone let them in We just let them in What do you mean Oh you left her like three minutes Yeah, you left her like three minutes. Gio, close the door. Nah, you close the door on us. I never put that door on us. Guess who did? They just not here? Oh, nah. Where's Mariah? Come on, let's see. I think Mariah's on top. Huh? She what? She's on top. Thank you for opening the door. That was nice of you. Because you're rude, […] Sorry. Alright guys, today's quiz. Today's a half day. It's true. There's a lot of time for a quiz. Wait, is class in that 12 or 12? Oh, stop! What do you think of the middle? The wood. It not the middle Did you saw your thing Yeah it is Oh there a big patch Umm before we get surrounded we going to put it in here I'm going to get to the HALA BEGIN. Bye! Go ahead and take two of the gear, please pass it. Alright, so let's do a quick review of what you need to know for the quiz. They're going to be giving equations in standard form that looks like this. They might give you equations say something like y equals x squared plus 3x and they say where the vertex You might have to find out what the vertex is of an equation like this. In order to find the vertex you need to find A and B. What's A for this equation? What's A for this equation? 1, great. A is 1. What's B for that equation? 1, 3, good. The vertex is... It's going to be a coordinate. Usually it's like x or y, or it could be h, k. This might be familiar from previous lessons. So you need to find h, you need to find k. We have a formula for h. h is negative b over 2a. k is simply taking h and substituting it.
+
+[04:55] into x. So k is going to be a h-squared plus b h plus c. If you run these two equations, you'll have the vertex. So, can someone tell me what is h? You have a is 1, b is 3. What is h? Oh my gosh, Braylee! What does H? Anyone know? All information is on the board. You should be able to find it out. Huh? One? Does everyone agree? H is one. Yes. Let's find out if it's actually true. B is three. A is one. So what is H? H in the water. That true In this context what is H as a number H is You are 80 the way there What is negative 3 over 2 times 1 What does that say? Negative 3 over 2 times 1. Negative B over 2A. If you thought it was negative 3 over 2, you were correct. Is that what you just said? Is that what someone just said? That's great. You're right. Alright, so in order to find K, we have the X coordinate, right? Yeah. We don't have the Y coordinate, so we need to plug it into this equation. I was only at the past three months I been pretty much Can you go get a little bit of a question I going to go get a little bit of a question I going to go get a little bit of a question I going to go get a little bit of a question Why did you order a little bit of a question Alright the only question is what is cake […] So I'm going to give everyone a piece of paper. Yes. Wait who? That's my cousin. Did I lose that one? No, you let it die. I'm always so mad at you for that. I didn't care about anything but my cousin. That was 20 years. Oh, that was a nice one. Yes. Alright, let's think you guys are done with the review, so we're going to go ahead and get started on the quiz. Can we, um, press the dial? Uh, yes. Rayleigh, can you go turn off the lights for us? Yes. Thank you. That's not I heard you. Alright, if you can find out this answer, you basically have the vertex, right? You have...
+
+[09:50] Mega 3 over 2, and whatever that answer is, take your time and multiply some fractions out. There's going to be a question similar to this on the test. I'm going to go ahead and get you the access code. Everyone go ahead and go to class link and then click EdSite. We're going to ask you for a start code. Start code is 80WJ9 Is it now this Uh H You didn need it Is it the 2 assessment Yeah the 2 um format assessment Great Well if you don need it then you don need it That great Charging computer Probably if you plug it over here Do you have a charger Yeah Here Let me plug it inside If you don have a laptop I give you a packet You don have a laptop so I give you some paper Okay, go ahead and get started. I'll pass out communicators in a second. I going to go to the D It only five questions so I think you have a good chance of getting a hundred Many people got a hundred You know what the ear-passes it does here? What do you want? The password is H0WJ9. Thank you.
+
+[14:45] I not sure what you doing but I not sure what you doing Thank you […] Oh this happened
+
+[19:40] It's still messy. Is it alright? I think it's D right? Well, I'll attack a little bit. Thank you I don know Thank you. It okay I didn say Which one? […] I don't know, but I don't know. You can't get a little back. You actually, I don't know. I don't know. Thank you. […]
+
+[24:35] Thank you. […] It is creepy It is weird Thank you […]
+
+[29:30] Oh yeah, she was probably going to talk in. I'm going to see you. Can you talk to her Yeah Are we going to sleep or are we not Yeah I going to sleep in the morning I'm going to sleep in the morning. Oh. I'm going to sleep in the morning. Are you ready for it? Nope. I don't want to. I don't want to have a little ready. Thank you. I just gonna walk out the classroom Who's the other way? Oh my God. […] Aaron, good job, you got the highest score. I got a 5%. I got a 60. Looks like everyone's done. Oh, except for Jill, I'm sorry. Jill, are you doing it? Good morning. Today I'm running over. I just don't see you here. Don't worry about it. We're going to a project in the library. We'll be making holiday cards for local and local.
+
+[34:25] Thank you. The D-A-Try, more than 40 vendedores are inscrito. Attention students, including the panel, and I will be leaving away the backpack behind Chicago today in the cafeteria. Alright, so if you got a squirrel quiz that's not what you like, just do this I-XL-E-E-9, get a smart squirrel of 60, take a picture of it, send it to me, and you'll get a $100 quiz, alright? Here you go. Okay. Hi, y'all. What What Do you know what you say How you doin Damn you look great at I'm doing bad. What are you talking about? I just wanted to call the water to the room. I wanted to call the water to the room. Alright guys, if you're done, go ahead and put your calculators up there, return on the pencils, and get your phones, get your phones. Pick it up now. This? Oh shit! Alright everyone please get ready to go and please return your calculators in the calculator bin also your pencils in the pencil bucket and get your wounds I swear, right? The joke is weird. Where? Did you see a pulse? Why did you see a pulse? No, I didn't see a pulse. No, I didn't see a pulse. Did you hear a pulse? Yeah. I saw a pulse. Cool, thanks. Go ahead and put it in the bucket. Along with the penis. Can you put the pencil in there? That's good. Thank you, sir. Do the eggs well. Step it up.
+
+[39:20] Those windows everywhere. This one went tight. The fight! The fight! It's like a moment to fight from six-pops. It hasn't yet to get it. Idris, I'm gonna go there. Thank you. Wait, Idris, can you go behind me? Yeah. That's very good. Thank you, Idris. Oh no, what the heck? I don't want to receive the question. Oh, you're not going to go, are you? Oh, okay. Oh, okay, I thought you were going to make these out of the way. And then, she goes, she gets so annoying. Like, I see how a bitch is, because I'm not getting mad. And it's so annoying that she doesn't. And the reason she's working on the kitchen, Oh, this is a little bit of a picture. Oh my god, I'm like, I'm a big girl. It's just like always arty. It's just like towards each other and it's like a hard arty. But she gets in size and she like getting on the board Thank you I need my phone. Thank you. Don't leave your phone. Okay. Wait, what? What happened? Why do you have to do this? My wife. My wife. Oh, no, no, no. Do you see my foot? How do you feel? The height comes from the face out here. Please, please, […] Congratulations, Rihanna. Rihanna has the highest grade in class. This is not the point! This is not the control! You're stupid! No! Amaryllis, can you turn on the lights for me, please? I got it! Thank you, Braylon and Amaryllis. You're so welcome. I'm like baby-eye-normal. I'm like baby-eye-normal. The rest of the guys have shot in charge of you. Really? Do you know who we like? A team. Is this what we do? Oh yeah. Is this what we like Yes Are they arrested I the biggest fan Yes Yes Was it a recipe And this one your friend He's lost. […] They have it already here. I thought you did it though! I thought you did it though! Ah, that's why she's going to be. You're being so lucky. I'm eating this. No, like, don't follow me. No, come back, brother.
+
+[44:15] The Dinosaur is a very good one, so we have to move the Dinosaur to the Dinosaur and the Dinosaur. Thank you.
+
+[49:10] The D-84. So, I can't see the data on the D-84. I'm going to go back to the D-40s, which is a good idea of the D-40s. The most important thing is to get our own data My name is the St Eri We have one or three or four Thank you This is the place to be One order of B-scores? Thank you sir. Thank you.
+
+[54:05] In this case, you can take these to the D-10-12. The D-10 is the D-10-12. The D-10-12 is the D-10, and the D-10-12 is the D-10. The D-10 is the D-10. The D-10 is the D-10. Thank you. Nice Good. Yeah. The Dugan's The Dugan's
+
+[59:00] Oh, let's go, bitch. I'm sitting out of here. Nice to see you. Sorry what happened. Yeah. It such a lovely day for a treat The D-84 is a very small part of the D-84. The D-80 is a very good one.
+
+[63:55] Ooh, I should get some of that. How was your break? Terrible. Terrible? Yeah. Did you get any extra sleep? Yeah. Good. That was good. No. No? You brought a big stash, man. Uh, brought a big ralty. Huh? Wow. No. Wow. It is what it is. When you go to college you can maybe say it as a fun story of being interested in school, that sort of thing. And meanwhile you get some break, you know, take the best out of it. Of course I want to see you in my glass but I was supposed to be in the glass right I know You know I felt bad I was like well I won be able to see you in concert I'm trying to get them to complain. The whole Jasmine. Yeah. Yeah. It's like four people from the Jasmine Wizard of Oz that they gotta go yell at Ms. Mechandale and say that they can't have a big fan prison anymore. It affects Jasmine more than that. Definitely. They need the release. Yeah, you're gonna still be in my class, right? Yeah. She was making it seem like she wanted to take me out though. That's the X? She was like, yeah, she was like, you sent this to Mr. Colton, he's your teacher? I was like, yeah, she's like... It's okay, I'm in trouble with Mrs. McEnroe as well. Wait, what? I accidentally didn't report a kid that was in my class. He just came in and he was supposed to be in another class. So she was like, what's the story behind that? I don't know, he came into this work and I figured guidance is behind schedule and she's like, can you explain more about that? Guidance is behind schedule and I was like, I'm sorry, I'll go check next time. That's her thing. Don worry I still be there That just her thing Strike the fear And apparently it works right It worked on me kind of working on you Yeah, get lots of sleep, man. Enjoy it. Enjoy it. You're stuck with it. You might as well turn it into lemonade, right? Is that what you say? Yeah. Hey, how come you don't have one? You want one? I got some money. No, thanks. Oh, okay. I only got it because I was waiting for it. Ah. Nice. Oh, we have a TV train. I better start with it. Oh, I'll see you. So, we'll see you next time.
+
+[68:49] Yeah, yeah, yeah. so The D-84 is a very good one.
+
+[73:44] For the first time, I was able to get the D.C. in the 80s and 80s. I'm going to go to the D.C. in the 80s and 80s and 80s. I'm going to go to the D.C. in the 80s. The D is a very good one Hey what up Um, nothing much. What you doing back down over here? Huh? What you doing over here right now? Uh, I kind of have to go to the music room. Oh, okay, okay. After you. Thank you. Okay, I'll see you. See you. I'm going to go to the D-84.
+
+[78:39] So I going to go ahead and see how the data is Thank you […] So I going to go to the D Thank you Thank you.
+
+[83:34] Thank you. […] The D is a test Thank you […]
+
+[88:29] Thank you. So I going to go to the D Thank you […] So I going to go to the D Thank you Thank you.
+
+[93:24] Thank you. So I going to go to the D Thank you Thank you. So I going to go ahead and see the data Thank you Thank you. So I going to go ahead and see the data from the D Thank you Thank you. So, I'm going to go back to the D-80, we're going to go back to the D-80.
+
+[98:18] Thank you. So I going to go to the D Mm Thank you. So let me see what I done Thank you Thank you. So I going to go ahead and see the data Thank you Thank you. We'll be right back.
+
+[103:13] Thank you. […] So I going to go to the D Thank you […]
+
+[108:08] Thank you. The D Now is a good example of the D Now Thank you […]
+
+[113:03] Thank you. […] The D Thank you […]
+
+[117:57] Thank you. […] So I going to go to the D Thank you […]
+
+[122:52] Thank you. Satsang with the Blooket Thank you […]
+
+[127:47]
