@@ -1,0 +1,79 @@
+{
+  "date": "2026-12-23",
+  "section": "G",
+  "course": "algebra2",
+  "plannedStart": "10:32",
+  "plannedEnd": "11:12",
+  "actualStart": "2026-12-23T10:32:15.329930-05:00[America\/New_York]",
+  "endBoundary": "2026-12-23T11:12-05:00[America\/New_York]",
+  "actualEnd": "2026-12-23T11:12:01.000269-05:00[America\/New_York]",
+  "model": "whisper-large-v3-turbo",
+  "state": "DONE",
+  "parts": [
+    {
+      "sequence": 1,
+      "file": "103215-part01.m4a",
+      "offsetSeconds": 0,
+      "complete": true,
+      "end": "2026-12-23T10:37:10.789350-05:00[America\/New_York]"
+    },
+    {
+      "sequence": 2,
+      "file": "103640-part02.m4a",
+      "offsetSeconds": 295,
+      "complete": true,
+      "end": "2026-12-23T10:42:05.818421-05:00[America\/New_York]"
+    },
+    {
+      "sequence": 3,
+      "file": "104136-part03.m4a",
+      "offsetSeconds": 590,
+      "complete": true,
+      "end": "2026-12-23T10:47:00.938973-05:00[America\/New_York]"
+    },
+    {
+      "sequence": 4,
+      "file": "104631-part04.m4a",
+      "offsetSeconds": 885,
+      "complete": true,
+      "end": "2026-12-23T10:51:55.985051-05:00[America\/New_York]"
+    },
+    {
+      "sequence": 5,
+      "file": "105126-part05.m4a",
+      "offsetSeconds": 1180,
+      "complete": true,
+      "end": "2026-12-23T10:56:51.041512-05:00[America\/New_York]"
+    },
+    {
+      "sequence": 6,
+      "file": "105621-part06.m4a",
+      "offsetSeconds": 1475,
+      "complete": true,
+      "end": "2026-12-23T11:01:45.977557-05:00[America\/New_York]"
+    },
+    {
+      "sequence": 7,
+      "file": "110116-part07.m4a",
+      "offsetSeconds": 1770,
+      "complete": true,
+      "end": "2026-12-23T11:06:40.953807-05:00[America\/New_York]"
+    },
+    {
+      "sequence": 8,
+      "file": "110611-part08.m4a",
+      "offsetSeconds": 2065,
+      "complete": true,
+      "end": "2026-12-23T11:11:36.001976-05:00[America\/New_York]"
+    },
+    {
+      "sequence": 9,
+      "file": "111106-part09.m4a",
+      "offsetSeconds": 2360,
+      "complete": true,
+      "end": "2026-12-23T11:12:00.981242-05:00[America\/New_York]"
+    }
+  ],
+  "pauses": [],
+  "uploadAt": "2026-12-23T11:12:01.082102-05:00[America\/New_York]"
+}
